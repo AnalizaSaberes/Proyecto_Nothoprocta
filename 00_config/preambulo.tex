@@ -1,0 +1,298 @@
+\usepackage{fontspec}
+\setmainfont{Arial}[Ligatures=TeX]
+
+\usepackage[spanish, es-tabla, es-nodecimaldot]{babel}
+\usepackage{geometry}
+\geometry{top=2.5cm, bottom=2.5cm, left=3cm, right=2.5cm}
+
+\usepackage{setspace}
+\onehalfspacing
+\setlength{\parskip}{4pt}
+\setlength{\parindent}{1.27cm}
+
+% Control de huérfanas y viudas
+\tolerance=1000
+\emergencystretch=2em
+\hyphenpenalty=5000
+\hbadness=10000
+\widowpenalty=10000
+\clubpenalty=10000
+
+\usepackage[table,xcdraw]{xcolor}
+
+% =========================================================
+% PALETA PRINCIPAL
+% =========================================================
+\definecolor{unCPblue}{HTML}{003366}
+\definecolor{azultesis}{HTML}{1F4E79}
+\definecolor{verdefuerte}{RGB}{0,110,70}
+
+% Color elegante para citas, enlaces y referencias
+\definecolor{citasverdeclaro}{RGB}{46,125,90}
+
+% Color de etiqueta de tablas y figuras
+\definecolor{tablazul}{RGB}{0,102,204}
+\definecolor{figuraesmeralda}{RGB}{46,125,90}
+
+% Color para numeración de ecuaciones
+\definecolor{ecuacioncolor}{RGB}{38,84,124}
+
+\definecolor{celestetesis}{HTML}{DCEAF7}
+\definecolor{grisfila}{HTML}{F7F9FC}
+\definecolor{grisclaro}{HTML}{EEF3F8}
+\definecolor{softgray}{HTML}{F5F5F5}
+
+\definecolor{sequia_marron}{RGB}{110,78,55}
+\definecolor{sequia_arena}{RGB}{245,238,224}
+\definecolor{sequia_rojo}{RGB}{150,70,55}
+\definecolor{sequia_oliva}{RGB}{95,110,70}
+
+% Colores para categorías de sequía/humedad
+\definecolor{ExtremelyWet}{HTML}{2166AC}
+\definecolor{VeryWet}{HTML}{4393C3}
+\definecolor{ModeratelyWet}{HTML}{92C5DE}
+\definecolor{SlightlyWet}{HTML}{DDEBF7}
+\definecolor{NearNormal}{HTML}{F7F7F7}
+\definecolor{MildDry}{HTML}{FDDBC7}
+\definecolor{ModeratelyDry}{HTML}{F4A582}
+\definecolor{SeverelyDry}{HTML}{D6604D}
+\definecolor{ExtremelyDry}{HTML}{B2182B}
+
+
+\definecolor{esferico}{RGB}{31,78,121}
+\definecolor{exponencial}{RGB}{0,153,102}
+\definecolor{gaussiano}{RGB}{204,102,0}
+\definecolor{nuggetcol}{RGB}{178,34,34}
+\definecolor{rangocol}{RGB}{90,90,90}
+
+\definecolor{krigingblue}{RGB}{31,78,121}
+\definecolor{kriginggreen}{RGB}{46,125,90}
+
+
+
+
+
+\definecolor{jointA}{RGB}{52,152,219}
+\definecolor{jointB}{RGB}{41,128,185}
+\definecolor{jointC}{RGB}{21,67,96}
+
+\definecolor{copA}{RGB}{46,204,113}
+\definecolor{copB}{RGB}{39,174,96}
+\definecolor{copC}{RGB}{25,111,61}
+
+\definecolor{accent}{RGB}{176,30,178}
+\definecolor{panelbg}{RGB}{249,249,250}
+\definecolor{panelborder}{RGB}{188,188,188}
+\definecolor{textgray}{RGB}{90,90,90}
+% =========================================================
+% PAQUETES DE CONTENIDO
+% =========================================================
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{siunitx}
+\usepackage{graphicx}
+\setlength{\headheight}{20pt}
+\graphicspath{{./07_imagenes/logos/}{./07_imagenes/capitulos/}{./07_imagenes/anexos/}}
+
+\usepackage{float}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{multirow}
+\usepackage{adjustbox}
+\usepackage{tabularx}
+\usepackage{pdflscape}
+\usepackage{pdfpages}
+\usepackage{subcaption}
+\usepackage{caption}
+\usepackage{csquotes}
+\usepackage{fontawesome5}
+\usepackage{enumitem}
+\usepackage{ragged2e}
+\usepackage{tabularray}
+\UseTblrLibrary{booktabs}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{fillbetween}
+\usetikzlibrary{arrows.meta}
+
+
+
+
+% =========================================================
+% TIKZ Y CAJAS
+% =========================================================
+\usepackage{tikz}
+\usetikzlibrary{shapes.geometric,arrows.meta,positioning,fit,backgrounds,calc,shadows}
+\usepackage[most]{tcolorbox}
+
+\usetikzlibrary{arrows.meta,positioning,matrix,fit,backgrounds}
+
+\usetikzlibrary{arrows.meta,positioning}
+% =========================================================
+% ESTRUCTURA Y FORMATO
+% =========================================================
+\usepackage{chngcntr}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage{tocloft}
+
+% Numeración continua de figuras y tablas
+\counterwithout{figure}{chapter}
+\counterwithout{table}{chapter}
+
+% =========================================================
+% LEYENDAS (CAPTION)
+% =========================================================
+\captionsetup{
+  justification=justified,
+  singlelinecheck=false,
+  labelsep=newline,
+  textfont=it
+}
+\captionsetup[table]{labelfont={bf,color=tablazul}, textfont=it}
+\captionsetup[figure]{labelfont={bf,color=figuraesmeralda}, textfont=it}
+
+% =========================================================
+% FORMATO DEL ÍNDICE (ToC)
+% =========================================================
+\renewcommand{\cfttoctitlefont}{\hfill\Large\bfseries\MakeUppercase}
+\renewcommand{\cftaftertoctitle}{\hfill}
+\renewcommand{\cftlottitlefont}{\hfill\Large\bfseries\MakeUppercase}
+\renewcommand{\cftafterlottitle}{\hfill}
+\renewcommand{\cftloftitlefont}{\hfill\Large\bfseries\MakeUppercase}
+\renewcommand{\cftafterloftitle}{\hfill}
+
+\renewcommand{\cftchappagefont}{\bfseries\color{citasverdeclaro}}
+\renewcommand{\cftchapleader}{\cftdotfill{\cftdotsep}}
+
+\makeatletter
+\newcommand{\chaptertocnumber}{}
+
+\renewcommand{\l@chapter}[2]{%
+  \ifnum \c@tocdepth >\m@ne
+    \addpenalty{-\@highpenalty}%
+    \vskip 1.2em%
+    \begingroup
+      % Detecta si la entrada tiene número de capítulo
+      \gdef\chaptertocnumber{}%
+      \setbox\z@=\hbox{%
+        \def\numberline##1{\gdef\chaptertocnumber{##1}}%
+        #1%
+      }%
+      \ifx\chaptertocnumber\@empty
+        % ===== PRELIMINARES: formato normal, sin "CAPÍTULO"
+        \parindent\z@
+        \rightskip\@pnumwidth
+        \parfillskip-\@pnumwidth
+        \bfseries
+        #1\hfill{\cftchappagefont #2}\par
+      \else
+        % ===== CAPÍTULOS NUMERADOS: formato centrado en dos líneas
+        \begin{center}
+          \bfseries CAPÍTULO~\chaptertocnumber
+        \end{center}%
+        \vspace{-0.6em}%
+        \noindent\makebox[\textwidth]{%
+          \hfill
+          \parbox[t]{0.78\textwidth}{%
+            \centering\bfseries
+            \def\numberline##1{}#1%
+          }%
+          \hfill
+          {\cftchappagefont #2}%
+        }%
+        \par
+      \fi
+    \endgroup
+  \fi
+}
+\makeatother
+
+
+%--------------------------------------------------------
+% ECUACIONES EN NÚMEROS ARÁBIGOS Y EN COLOR AZUL MARINO
+%--------------------------------------------------------
+\definecolor{ecuacioncolor}{RGB}{0.31,0.78,0.47}
+
+% Quita la dependencia del contador equation respecto al chapter
+\counterwithout{equation}{chapter}
+
+% Numeración solo arábiga
+\renewcommand{\theequation}{\arabic{equation}}
+
+% Color del número de ecuación
+\makeatletter
+\def\tagform@#1{\maketag@@@{\color{ecuacioncolor}(\ignorespaces#1\unskip\@@italiccorr)}}
+\makeatother
+
+
+
+
+% =========================================================
+% NUMERACIÓN Y TÍTULOS EN EL TEXTO
+% =========================================================
+\renewcommand{\thechapter}{\Roman{chapter}}
+\renewcommand{\thesection}{\arabic{chapter}.\arabic{section}}
+\renewcommand{\thesubsection}{\thesection.\arabic{subsection}}
+\renewcommand{\thesubsubsection}{\thesubsection.\arabic{subsubsection}}
+
+\setcounter{secnumdepth}{3}
+\setcounter{tocdepth}{3}
+
+\titleformat{\chapter}[display]
+  {\normalfont\bfseries\normalsize\centering}
+  {CAPÍTULO~\Roman{chapter}}
+  {0.5ex}
+  {\MakeUppercase}
+\titlespacing*{\chapter}{0pt}{-20pt}{1.2\baselineskip}
+
+\titleformat{\section}[hang]
+  {\normalfont\bfseries\normalsize}
+  {\thesection.}{0.8em}{}
+
+\titleformat{\subsection}[hang]
+  {\normalfont\bfseries\normalsize}
+  {\thesubsection.}{0.8em}{}
+
+\titleformat{\subsubsection}[hang]
+  {\normalfont\bfseries\itshape\normalsize}
+  {\thesubsubsection.}{0.8em}{}
+
+% =========================================================
+% ENCABEZADOS Y PIES
+% =========================================================
+\pagestyle{fancy}
+\fancyhf{}
+\setlength{\headheight}{25pt}
+
+\fancyfoot[R]{\small \thepage}
+
+\renewcommand{\headrulewidth}{1pt}
+\renewcommand{\headrule}{%
+  \hbox to\headwidth{\color{azultesis}\leaders\hrule height \headrulewidth\hfill}
+}
+\renewcommand{\footrulewidth}{0pt}
+
+% =========================================================
+% BIBLIOGRAFÍA
+% =========================================================
+\usepackage[backend=biber,style=apa,natbib=true,backref=true]{biblatex}
+\DefineBibliographyStrings{spanish}{
+  backrefpage  = {Citado en la pág.},
+  backrefpages = {Citado en las págs.}
+}
+\addbibresource{06_bibliografia/bibliografia.bib}
+
+% =========================================================
+% HIPERVÍNCULOS
+% =========================================================
+\usepackage{hyperref}
+\hypersetup{
+  linktocpage=true,
+  colorlinks=true,
+  linkcolor=citasverdeclaro,
+  citecolor=citasverdeclaro,
+  urlcolor=citasverdeclaro,
+  pdftitle={Tesis Doctoral UNCP},
+  pdfauthor={Virgilio Arriaga Gómez}
+}

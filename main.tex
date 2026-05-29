@@ -1,0 +1,63 @@
+\documentclass[12pt,oneside,a4paper]{report}
+
+% Carga de configuraciones desde la carpeta 00_config
+\input{00_config/preambulo}
+\input{00_config/comandos}
+
+\begin{document}
+
+% --- SECCIÓN PRELIMINAR (Números Romanos) ---
+\pagenumbering{roman}
+\fancyfoot[C]{}
+\fancyfoot[R]{\small \roman{page}}
+\fancyhead{}
+
+% Portada adaptada para el grupo
+\input{00_config/portada_proyecto}
+
+% Índice General
+\clearpage
+\phantomsection
+\addcontentsline{toc}{chapter}{Índice General}
+\tableofcontents
+
+% Índice de Tablas y Figuras
+\clearpage
+\phantomsection
+\addcontentsline{toc}{chapter}{Índice de Tablas}
+\listoftables
+
+\clearpage
+\phantomsection
+\addcontentsline{toc}{chapter}{Índice de Figuras}
+\listoffigures
+
+% Resumen Ejecutivo del Proyecto
+\clearpage
+\input{01_preliminares/resumen_ejecutivo}
+
+% =========================================================
+% CONTENIDO PRINCIPAL (Números Arábigos)
+% =========================================================
+\clearpage
+\pagenumbering{arabic}
+\setcounter{page}{1} % Inicia la paginación del cuerpo en 1
+
+\fancyhead[L]{%
+\small\itshape Universidad Nacional del Centro del Perú}
+\fancyhead[R]{\small\itshape Capítulo \thechapter}
+\fancyfoot[R]{\small \thepage}
+
+% --- CARGA DE LOS CAPÍTULOS DEL PROYECTO ---
+\input{02_capitulos/capitulo1_descripcion}
+\input{02_capitulos/capitulo2_marco_teorico}
+\input{02_capitulos/capitulo3_innovacion_mercado}
+\input{02_capitulos/capitulo4_analisis_financiero}
+
+% =========================================================
+% REFERENCIAS Y BIBLIOGRAFÍA
+% =========================================================
+\clearpage
+\printbibliography[heading=bibintoc, title={Referencias Bibliográficas}]
+
+\end{document}

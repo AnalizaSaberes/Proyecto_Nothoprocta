@@ -1,0 +1,24 @@
+\babel@toc {spanish}{}\relax 
+\contentsline {chapter}{Índice General}{\es@scroman {i}}{section*.1}%
+\contentsline {chapter}{Índice de Tablas}{\es@scroman {ii}}{section*.2}%
+\contentsline {chapter}{Índice de Figuras}{\es@scroman {iii}}{section*.3}%
+\contentsline {chapter}{Resumen Ejecutivo}{\es@scroman {iv}}{chapter*.4}%
+\contentsline {chapter}{\numberline {I}Descripción de la Empresa y del Problema}{1}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Descripción de la Empresa Comunitaria}{1}{section.1.1}%
+\contentsline {subsection}{\numberline {1.1.1}Datos Generales y Actividad}{1}{subsection.1.1.1}%
+\contentsline {subsection}{\numberline {1.1.2}Direccionamiento Estratégico}{1}{subsection.1.1.2}%
+\contentsline {section}{\numberline {1.2}Objetivos del Proyecto}{2}{section.1.2}%
+\contentsline {subsection}{\numberline {1.2.1}Objetivo General}{2}{subsection.1.2.1}%
+\contentsline {subsection}{\numberline {1.2.2}Objetivos Específicos}{2}{subsection.1.2.2}%
+\contentsline {section}{\numberline {1.3}Planteamiento y Definición del Problema}{2}{section.1.3}%
+\contentsline {section}{\numberline {1.4}Justificación del Proyecto}{3}{section.1.4}%
+\contentsline {chapter}{\numberline {II}Marco Teórico}{4}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Ecología y Conservación de la Perdiz Cordillerana (\textit {Nothoprocta ornata})}{4}{section.2.1}%
+\contentsline {section}{\numberline {2.2}Servicios Ecosistémicos e Importancia Estratégica de los Pajonales Altoandinos}{4}{section.2.2}%
+\contentsline {section}{\numberline {2.3}El Manejo Comunitario de Fauna Silvestre como Estrategia de Biocomercio y Política Pública}{5}{section.2.3}%
+\contentsline {chapter}{\numberline {III}Propuesta de Innovación y Estudio de Mercado}{6}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Descripción de la Innovación Propuesta}{6}{section.3.1}%
+\contentsline {subsection}{\numberline {3.1.1}Explicación de la Idea Innovadora}{6}{subsection.3.1.1}%
+\contentsline {subsection}{\numberline {3.1.2}Características Diferenciadoras respecto a lo Existente}{6}{subsection.3.1.2}%
+\contentsline {subsection}{\numberline {3.1.3}Valor Agregado y Mejora Continua}{7}{subsection.3.1.3}%
+\contentsline {subsection}{\numberline {3.1.4}Impacto Multidimensional (Triple Resultado)}{7}{subsection.3.1.4}%

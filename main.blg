@@ -1,0 +1,9 @@
+[2] Config.pm:328> INFO - This is Biber 2.21
+[2] Config.pm:331> INFO - Logfile is 'main.blg'
+[418] biber-darwin:342> INFO - === vie may 29, 2026, 06:16:32
+[508] Biber.pm:421> INFO - Reading 'main.bcf'
+[971] Biber.pm:1002> INFO - Found 8 citekeys in bib section 0
+[1162] Biber.pm:4487> INFO - Processing section 0
+[1271] Biber.pm:4678> INFO - Looking for bibtex file '06_bibliografia/bibliografia.bib' for section 0
+[2358] Utils.pm:479> ERROR - Cannot find '06_bibliografia/bibliografia.bib'!
+[2359] Biber.pm:137> INFO - ERRORS: 1
